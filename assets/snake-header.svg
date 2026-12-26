@@ -1,0 +1,22 @@
+<svg width="900" height="84" viewBox="0 0 900 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots5h" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.8" fill="#111111" fill-opacity="0.25" />
+    </pattern>
+  </defs>
+  <rect width="900" height="84" fill="#FAFAFA" />
+  <rect width="900" height="84" fill="url(#dots5h)" />
+
+  <rect x="28" y="16" width="844" height="58" fill="#111111" />
+  <rect x="20" y="10" width="844" height="58" fill="#FFFFFF" stroke="#111111" stroke-width="4" />
+
+  <rect x="44" y="27" width="38" height="28" fill="#111111" />
+  <rect x="42" y="25" width="38" height="28" fill="#FFE100" stroke="#111111" stroke-width="2.5" />
+  <text x="61" y="44" font-family="monospace" font-size="14" font-weight="900" fill="#111111" text-anchor="middle">05</text>
+
+  <text x="96" y="45" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" fill="#111111">Contribution Grid</text>
+
+  <rect x="692" y="27" width="144" height="26" fill="#111111" />
+  <rect x="690" y="25" width="144" height="26" fill="#EF4444" stroke="#111111" stroke-width="2" />
+  <text x="762" y="42" font-family="monospace" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">SNAKE ACTIVITY</text>
+</svg>
